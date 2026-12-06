@@ -11,3 +11,5 @@
 !noctalia/**
 !zsh/
 !zsh/**
+!kitty/
+!kitty/**
