@@ -1,0 +1,6 @@
+require("config.options")
+require("config.lazy")
+require("config.style")
+require("config.code")
+require("config.fileNav")
+require("config.mini")
